@@ -30,7 +30,7 @@ Trois fins sont possibles lors d'une partie :
 * si toutes les pièces sont posées sur le plateau, sans qu'il n'y est un gagnant, la partie est une égalité.
 
 
-## Documentation officielle de la règle
+## Documentation de la règle
 
 [gigamic quantik rules](https://www.mastersofgames.com/cat/board/gigamic-quantik-game.htm)
 
