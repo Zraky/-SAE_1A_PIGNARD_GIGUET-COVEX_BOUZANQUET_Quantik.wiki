@@ -32,11 +32,5 @@ rectangle Crédit{
 
 @enduml
 
-# Tableau
-
-[Tableau.ods](https://codefirst.iut.uca.fr/git/2025_SAE_1A/SAE_1A_G2_PIGNARD_GIGUET-COVEX_BOUZANQUET_Quantik/src/commit/903b9a455bc55caab750f6d5507549f11ac6b6df/analyse/casDUtilisation/Cas%20d%27utilisation.ods)
-
-[Tableau.xlsx](https://codefirst.iut.uca.fr/git/2025_SAE_1A/SAE_1A_G2_PIGNARD_GIGUET-COVEX_BOUZANQUET_Quantik/src/commit/903b9a455bc55caab750f6d5507549f11ac6b6df/analyse/casDUtilisation/Cas%20d%27utilisation.xlsx)
-
     
  
